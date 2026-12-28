@@ -31,14 +31,8 @@ index abf0c36b..39cfeaaa 100644
  #include <time.h>
  #include <sys/types.h>
  #include <sys/timeb.h>
-@@ -566,8 +567,8 @@ int main(int argc, char* argv[])
- 	}
- 
- 	// Create a mods temporary directory.
+@@ -569,2 +569,2 @@ int main(int argc, char* argv[])
 -	char tempPath[TFE_MAX_PATH];
-+	char tempPath[TFE_MAX_PATH] = { 0 };
 -	sprintf(tempPath, "%sTemp/", TFE_Paths::getPath(PATH_PROGRAM_DATA));
++	char tempPath[TFE_MAX_PATH] = { 0 };
 +	sprintf(tempPath, std::filesystem::temp_directory_path().c_str());
- 	if (!FileUtil::directoryExits(tempPath))
- 	{
- 		FileUtil::makeDirectory(tempPath);

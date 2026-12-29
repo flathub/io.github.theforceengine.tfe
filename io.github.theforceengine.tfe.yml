@@ -102,10 +102,10 @@ modules:
       # Install AdjustableHud mod’s AppStream metadata
       - install -Dvm 0644 -t "$FLATPAK_DEST/share/TheForceEngine/Mods/share/metainfo"
         "TheForceEngine/$FLATPAK_ID.Mod.AdjustableHud.metainfo.xml"
-      # Compose AdjustableHud mod’s AppStream metadata catalog
-      - appstreamcli compose --prefix=/ --origin="$FLATPAK_ID.Mod.AdjustableHud" --result-root="$FLATPAK_DEST/share/TheForceEngine/Mods"
-        --data-dir="$FLATPAK_DEST/share/TheForceEngine/Mods/share/app-info/xmls" --icons-dir="$FLATPAK_DEST/share/TheForceEngine/Mods/share/app-info/icons/flatpak"
-        --components="$FLATPAK_ID.Mod.AdjustableHud" "$FLATPAK_DEST/share/TheForceEngine/Mods"
+      # # Compose AdjustableHud mod’s AppStream metadata catalog
+      # - appstreamcli compose --prefix=/ --origin="$FLATPAK_ID.Mod.AdjustableHud" --result-root="$FLATPAK_DEST/share/TheForceEngine/Mods"
+      #   --data-dir="$FLATPAK_DEST/share/TheForceEngine/Mods/share/app-info/xmls" --icons-dir="$FLATPAK_DEST/share/TheForceEngine/Mods/share/app-info/icons/flatpak"
+      #   --components="$FLATPAK_ID.Mod.AdjustableHud" "$FLATPAK_DEST/share/TheForceEngine/Mods"
 
   # Add a wrapper script that points TFE_DATA_HOME to the correct location within the sandbox
   - name: launch_script

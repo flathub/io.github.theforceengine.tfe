@@ -2,15 +2,14 @@ diff --git a/TheForceEngine/TFE_FileSystem/paths-posix.cpp b/TheForceEngine/TFE_
 index 02a79f8d..38c9eea5 100644
 --- a/TheForceEngine/TFE_FileSystem/paths-posix.cpp
 +++ b/TheForceEngine/TFE_FileSystem/paths-posix.cpp
-@@ -98,9 +98,7 @@ namespace TFE_Paths
- 		}
-
- 		std::string s;
--		s = std::string("/usr/local/share/") + append + "/";
--		s_systemPaths.push_back(s);
--		s = std::string("/usr/share/") + append + "/";
-+		s = std::string("/app/share/") + append + "/";
- 		s_systemPaths.push_back(s);
+@@ -120,8 +120,6 @@ namespace TFE_Paths
+		} else {
+-			s = std::string("/usr/local/share/") + append + "/";
+-			s_systemPaths.push_back(s);
+-			s = std::string("/usr/share/") + append + "/";
++			s = std::string("/app/share/") + append + "/";
+ 			s_systemPaths.push_back(s);
+		}
  		setTFEPath(append, PATH_PROGRAM_DATA);
  		s_systemPaths.push_back(getPath(PATH_PROGRAM_DATA));
 @@ -119,7 +117,7 @@ namespace TFE_Paths

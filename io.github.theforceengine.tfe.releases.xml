@@ -1,4 +1,12 @@
 <releases>
+    <release version="1.30.100" date="2026-12-23">
+        <url>https://github.com/TheForceEngine/TheForceEngine/releases/tag/v1.30.100</url>
+        <description>
+            <p>This is the culmination of changes from 2026. The big ticket items is the
+                support for Remastered Cutscenes, MacOS builds and enhanced UI features
+                as as well Level Editor enhancements.</p>
+        </description>
+    </release>
     <release version="1.22.420" date="2025-09-10">
         <url>https://github.com/TheForceEngine/TheForceEngine/releases/tag/v1.22.420</url>
         <description>
